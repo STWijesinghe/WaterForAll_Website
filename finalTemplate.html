@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Final Template</title>
+        <link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+        <header>
+            <h3>Clean water for EVERYONE</h3>
+        </header>
+
+        <nav>
+            <div class="logo">
+                <a href="#"><img src="images/Logo.png" alt="Website Logo"></a>
+            </div>
+            <div class="toggle" onclick="toggleMenu()">
+                <a href="#"><img src="images/menue.png" alt="Menue"  width="40px"></a>
+            </div>
+            <ul class="menue">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Info</a></li>
+                <li><a href="#">Table</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </nav>
+
+        <script>
+            function toggleMenu(){
+                const menu=document.querySelector('.menue');
+                menu.classList.toggle('active');
+            }
+        </script>
+
+        <main>
+            <h2>Hi</h2>
+            <h2>Hi</h2>
+            <h2>Hi</h2>
+            <h2>Hi</h2>
+            <h2>Hi</h2>
+            <h2>Hi</h2>
+            <h2>Hi</h2>
+            <h2>Hi</h2>
+        </main>
+        
+        <footer class="footer">
+            <div class="contact">
+                <h2>Get in Touch</h2>
+                <span class="topics">Find Us</span>
+                <p>Galle Road, Colombo, Sri Lanka</p>
+
+                <span class="topics">Call Us</span>
+                <p>+94 865 741 963</p>
+
+                <span class="topics">Write Us</span>
+                <p><a href="#">waterforall@gmail.com</a></p>
+            </div>
+
+            <div class="links">
+                <h2>Quick Links</h2>
+                <p><a href="#">Home</a></p>
+                <p><a href="#">Info</a></p>
+                <p><a href="#">Table</a></p>
+                <p><a href="#">Contact</a></p>
+                <p><a href="#">About</a></p>
+            </div>
+
+            <!--<div class="editorPage">
+                <h2>Editors</h2>
+                <p><a href="#">Student 1</a></p>
+                <p><a href="#">Student 2</a></p>
+                <p><a href="#">Student 3</a></p>
+                <p><a href="#">Student 4</a></p>
+
+            </div>-->
+
+            <div class="social">
+                <h2>Follow Us</h2>
+                <a href="#"><img src="images/whatsapp.png"></a>
+                <a href="#"><img src="images/youtube.png"></a>
+                <a href="#"><img src="images/linkedin.png"></a>
+                <a href="#"><img src="images/facebook.png"></a>
+            </div>
+            
+            
+        </footer>
+        <div class="copyright">
+            <p>&copy; copyright 2025. All rights reserved</p>
+        </div>
+	</body>
+</html>

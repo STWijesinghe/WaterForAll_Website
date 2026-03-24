@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Info</title>
+        <link rel="stylesheet" href="style.css">
+
+        <style>
+        main {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        main h2 {
+            color: rgb(100, 190, 240);
+            margin-top: 40px;
+        }
+        main p {
+            line-height: 1.6;
+            font-size: 18px;
+        }
+        .info-section {
+            margin-bottom: 40px;
+        }
+        .info-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .card {
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .card img {
+            width: 60px;
+            margin-bottom: 10px;
+        }
+        .infographic {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        .infographic img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+    </style>
+	</head>
+	<body>
+        <header>
+            <h3>Clean water for EVERYONE</h3>
+        </header>
+
+        <nav>
+            <div class="logo">
+                <a href="home.html"><img src="images/Logo.png" alt="Website Logo"></a>
+            </div>
+            <div class="toggle" onclick="toggleMenu()">
+                <a href="#"><img src="images/menue.png" alt="Menue"  width="40px"></a>
+            </div>
+            <ul class="menue">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="info.html">Info</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+        <script>
+            function toggleMenu(){
+                const menu=document.querySelector('.menue');
+                menu.classList.toggle('active');
+            }
+        </script>
+
+        <main>
+        <section class="info-section">
+            <h2>Overview of SDG 6</h2>
+            <p>SDG 6 aims to <em>“Ensure availability and sustainable management of water and sanitation for all.”</em> 
+               Access to clean water and sanitation is essential for health, dignity, and sustainable development. 
+               Yet billions of people still face challenges in accessing these basic needs.</p>
+        </section>
+
+        <section class="info-section">
+            <h2>Key Areas of Focus</h2>
+            <div class="info-cards">
+                <div class="card">
+                    <img src="images/water.png" alt="Water Drop Icon">
+                    <h3>Access to Clean Water</h3>
+                    <p>Over 2.2 billion people lack safe drinking water. Clean water prevents disease and improves health.</p>
+                </div>
+                <div class="card">
+                    <img src="images/antiseptic.png" alt="Sanitation Icon">
+                    <h3>Sanitation & Hygiene</h3>
+                    <p>3.5 billion people still lack access to safe sanitation and hygiene facilities, affecting health and dignity.</p>
+                </div>
+                <div class="card">
+                    <img src="images/sewage.png" alt="Wastewater Icon">
+                    <h3>Wastewater Management</h3>
+                    <p>Less than 60% of wastewater is safely treated globally. Recycling and treatment can protect water sources.</p>
+                </div>
+                <div class="card">
+                    <img src="images/conservation.png" alt="Ecosystem Icon">
+                    <h3>Ecosystem Protection</h3>
+                    <p>Rivers, lakes, and groundwater are vital ecosystems. Protecting them ensures biodiversity and future supply.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <h2>Infographic</h2>
+            <div class="infographic">
+                <img src="images/waterCycle.jpg" alt="Water Cycle Infographic">
+            </div>
+        </section>
+    </main>
+        
+        <footer class="footer">
+            <div class="contact">
+                <h2>Get in Touch</h2>
+                <span class="topics">Find Us</span>
+                <p>Galle Road, Colombo, Sri Lanka</p>
+
+                <span class="topics">Call Us</span>
+                <p>+94 865 741 963</p>
+
+                <span class="topics">Write Us</span>
+                <p><a href="#">waterforall@gmail.com</a></p>
+            </div>
+
+            <div class="links">
+                <h2>Quick Links</h2>
+                <p><a href="home.html">Home</a></p>
+                <p><a href="info.html">Info</a></p>
+                <p><a href="table.html">Table</a></p>
+                <p><a href="contact.html">Contact</a></p>
+                <p><a href="about.html">About</a></p>
+            </div>
+
+            <div class="social">
+                <h2>Follow Us</h2>
+                <a href="#"><img src="images/whatsapp.png"></a>
+                <a href="#"><img src="images/youtube.png"></a>
+                <a href="#"><img src="images/linkedin.png"></a>
+                <a href="#"><img src="images/facebook.png"></a>
+            </div>
+            
+            
+        </footer>
+        <div class="copyright">
+            <p>&copy; copyright 2025. All rights reserved</p>
+        </div>
+	</body>
+</html>

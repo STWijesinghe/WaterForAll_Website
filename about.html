@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>About</title>
+        <link rel="stylesheet" href="style.css">
+
+        <style>
+        main {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        h2 {
+            color: rgb(100, 190, 240);
+            margin-top: 30px;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin: 10px 0 20px;
+        }
+        .about-section {
+            margin-bottom: 40px;
+        }
+    </style>
+	</head>
+	<body>
+        <header>
+            <h3>Clean water for EVERYONE</h3>
+        </header>
+
+        <nav>
+            <div class="logo">
+                <a href="home.html"><img src="images/Logo.png" alt="Website Logo"></a>
+            </div>
+            <div class="toggle" onclick="toggleMenu()">
+                <a href="#"><img src="images/menue.png" alt="Menue"  width="40px"></a>
+            </div>
+            <ul class="menue">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="info.html">Info</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+        <script>
+            function toggleMenu(){
+                const menu=document.querySelector('.menue');
+                menu.classList.toggle('active');
+            }
+        </script>
+
+        <main>
+            <section class="about-section">
+            <h2>Why This Website Was Built</h2>
+            <p>
+                This website was created to raise awareness about <strong>SDG 6: Clean Water and Sanitation</strong>. 
+                Billions of people worldwide still lack safe drinking water and proper sanitation. 
+                By sharing information and resources, we hope to inspire action and highlight the importance of sustainable water management.
+            </p>
+        </section>
+
+        <section class="about-section">
+            <h2>Our Mission</h2>
+            <p>
+                Our mission is simple: to support clean water and sanitation for all. 
+                We aim to educate, advocate, and empower communities to take action towards safe water access, improved sanitation, and ecosystem protection.
+            </p>
+        </section>
+
+        <section class="about-section">
+            <h2>Who We Are</h2>
+            <p>
+                We are a group of students and activists passionate about sustainability and global development. 
+                Through this project, we contribute our voices and skills to support the achievement of the United Nations’ Sustainable Development Goal 6.
+            </p>
+        </section>
+
+        <section class="about-section">
+            <h2>Future Vision</h2>
+            <p>
+                Looking ahead, we envision a world where everyone has access to safe, affordable, and sustainable water and sanitation. 
+                We plan to continue spreading awareness, supporting NGOs and organizations working on water issues, and sharing resources that empower individuals and communities to take part in this mission.
+            </p>
+        </section>
+        </main>
+        
+        <footer class="footer">
+            <div class="contact">
+                <h2>Get in Touch</h2>
+                <span class="topics">Find Us</span>
+                <p>Galle Road, Colombo, Sri Lanka</p>
+
+                <span class="topics">Call Us</span>
+                <p>+94 865 741 963</p>
+
+                <span class="topics">Write Us</span>
+                <p><a href="#">waterforall@gmail.com</a></p>
+            </div>
+
+            <div class="links">
+                <h2>Quick Links</h2>
+                <p><a href="home.html">Home</a></p>
+                <p><a href="info.html">Info</a></p>
+                <p><a href="table.html">Table</a></p>
+                <p><a href="contact.html">Contact</a></p>
+                <p><a href="about.html">About</a></p>
+            </div>
+
+            <div class="social">
+                <h2>Follow Us</h2>
+                <a href="#"><img src="images/whatsapp.png"></a>
+                <a href="#"><img src="images/youtube.png"></a>
+                <a href="#"><img src="images/linkedin.png"></a>
+                <a href="#"><img src="images/facebook.png"></a>
+            </div>
+            
+            
+        </footer>
+        <div class="copyright">
+            <p>&copy; copyright 2025. All rights reserved</p>
+        </div>
+	</body>
+</html>

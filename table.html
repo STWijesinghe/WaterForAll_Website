@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Table</title>
+        <link rel="stylesheet" href="style.css">
+
+        <style>
+            table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 10px 15px;
+      border: 1px solid #ddd;
+      text-align: center;
+    }
+    th {
+      background-color: #333;
+      color: white;
+    }
+    /* Zebra striping */
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+    /* Hover effect */
+    tr:hover {
+      background-color: #dbeafe;
+      transition: 0.2s;
+    }
+    caption {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+        </style>
+	</head>
+	<body>
+        <header>
+            <h3>Clean water for EVERYONE</h3>
+        </header>
+
+        <nav>
+            <div class="logo">
+                <a href="home.html"><img src="images/Logo.png" alt="Website Logo"></a>
+            </div>
+            <div class="toggle" onclick="toggleMenu()">
+                <a href="#"><img src="images/menue.png" alt="Menue"  width="40px"></a>
+            </div>
+            <ul class="menue">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="info.html">Info</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+        <script>
+            function toggleMenu(){
+                const menu=document.querySelector('.menue');
+                menu.classList.toggle('active');
+            }
+        </script>
+
+        <main>
+
+            <p>
+                Safe drinking water access is one of the prime indicators of sustainable development and the status of health.
+The table below points out the percentage of populations in South Asian countries to be dependent on
+The number of people safely using basic, limited, unimproved, or surface water services in 2022 would be.
+The data will be useful to comprehend the inequality and development throughout the region. <br><br>
+                Reference: <i>https://www.sdg6data.org/en/indicator/6.1.1</i>
+            </p>
+
+            <table>
+    <caption>Proportion of population using safely managed drinking water services in South Asia (2022)</caption>
+    <thead>
+      <tr>
+        <th>Country</th>
+        <th>Year</th>
+        <th>Safely managed service</th>
+        <th>At least basic service</th>
+        <th>Basic service</th>
+        <th>Limited service</th>
+        <th>Unimproved</th>
+        <th>Surface water</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Afghanistan</td>
+        <td>2022</td>
+        <td>30.03</td>
+        <td></td>
+        <td>52.14</td>
+        <td>1.17</td>
+        <td>10.48</td>
+        <td>6.18</td>
+      </tr>
+      <tr>
+        <td>Bangladesh</td>
+        <td>2022</td>
+        <td>59.11</td>
+        <td></td>
+        <td>38.99</td>
+        <td>1.19</td>
+        <td>0.1</td>
+        <td>0.62</td>
+      </tr>
+      <tr>
+        <td>Bhutan</td>
+        <td>2022</td>
+        <td>73.34</td>
+        <td></td>
+        <td>25.79</td>
+        <td>0.65</td>
+        <td>0.19</td>
+        <td>0.03</td>
+      </tr>
+      <tr>
+        <td>India</td>
+        <td>2022</td>
+        <td>-</td>
+        <td>93.3</td>
+        <td></td>
+        <td>4.18</td>
+        <td>1.98</td>
+        <td>0.54</td>
+      </tr>
+      <tr>
+        <td>Maldives</td>
+        <td>2022</td>
+        <td>-</td>
+        <td>99.56</td>
+        <td></td>
+        <td>0.05</td>
+        <td>0.39</td>
+        <td>0</td>
+      </tr>
+      <tr>
+        <td>Nepal</td>
+        <td>2022</td>
+        <td>16.12</td>
+        <td></td>
+        <td>75.12</td>
+        <td>4.18</td>
+        <td>3.43</td>
+        <td>1.16</td>
+      </tr>
+      <tr>
+        <td>Pakistan</td>
+        <td>2022</td>
+        <td>50.6</td>
+        <td></td>
+        <td>40.02</td>
+        <td>4.45</td>
+        <td>3.79</td>
+        <td>1.14</td>
+      </tr>
+      <tr>
+        <td>Sri Lanka</td>
+        <td>2022</td>
+        <td>47.13</td>
+        <td></td>
+        <td>42.18</td>
+        <td>1.79</td>
+        <td>6.81</td>
+        <td>2.09</td>
+      </tr>
+    </tbody>
+  </table>
+  <br><br><br><br><br>
+        </main>
+        
+        <footer class="footer">
+            <div class="contact">
+                <h2>Get in Touch</h2>
+                <span class="topics">Find Us</span>
+                <p>Galle Road, Colombo, Sri Lanka</p>
+
+                <span class="topics">Call Us</span>
+                <p>+94 865 741 963</p>
+
+                <span class="topics">Write Us</span>
+                <p><a href="#">waterforall@gmail.com</a></p>
+            </div>
+
+            <div class="links">
+                <h2>Quick Links</h2>
+                <p><a href="home.html">Home</a></p>
+                <p><a href="info.html">Info</a></p>
+                <p><a href="table.html">Table</a></p>
+                <p><a href="contact.html">Contact</a></p>
+                <p><a href="about.html">About</a></p>
+            </div>
+
+            <div class="social">
+                <h2>Follow Us</h2>
+                <a href="#"><img src="images/whatsapp.png"></a>
+                <a href="#"><img src="images/youtube.png"></a>
+                <a href="#"><img src="images/linkedin.png"></a>
+                <a href="#"><img src="images/facebook.png"></a>
+            </div>
+            
+            
+        </footer>
+        <div class="copyright">
+            <p>&copy; copyright 2025. All rights reserved</p>
+        </div>
+	</body>
+</html>

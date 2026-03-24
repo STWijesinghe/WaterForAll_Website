@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Home</title>
+        <link rel="stylesheet" href="style.css">
+
+        <style>
+            .background {
+                opacity: 1;
+                transition: 0.5s ease-in-out;
+                position: relative;
+                margin-top: 10px;
+            }
+
+            .background .text {
+                display: flex;
+                justify-content: center;
+                position: absolute;
+                padding: 20px, 20px;
+                background: rgba(0, 0, 0, 0.5);
+                margin-left: 5px;
+                margin-right: 5px;
+                bottom: 8px;
+                width: fit-content;
+                color: white;
+                font-size: 25px;
+                text-align: center;
+            }
+
+            .background:hover{
+                transform: translateY(20px);
+                
+            }
+            .container {
+                display: flex;
+                justify-content: space-evenly;
+                flex-wrap: wrap;
+        
+            }
+
+            .card{
+                width: 300px;
+                height: 450px;
+                position: relative;
+                /*z-index: 2;*/
+                transition: 0.5s ease-in-out;
+                overflow: hidden;
+                margin-bottom: 100px;
+            }
+
+            .card:hover {
+                transform: translateY(20px);
+            }    
+            
+            .card:hover::before{
+                opacity: 1;
+            }
+
+            .article{
+                position: absolute;
+                left: 0;
+                bottom: -100px;
+                width: 300px;
+                text-align: center;
+                color: white;
+                background-color: rgba(0, 0, 0, 0.5);
+                transition: 0.5s ease-in-out;
+            }
+            
+            .article:hover{
+                transform: translateY(-100px);
+                cursor: pointer;
+            }
+            
+            .button{
+                padding: 10px;
+                margin-bottom: 40px;
+                background-color: rgb(131, 230, 18);
+                cursor: pointer;
+                border: 0;
+            }
+            
+           .about{
+            display: flex;
+            /*background-color: rgb(185, 255, 165);*/
+            margin-top: 50px;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+           }
+
+           .x{
+                width: 500px;
+                height: 450px;
+                text-align: center;
+                border: 1px solid black;
+                margin-bottom:20px; 
+                font-size: 20px;
+            }
+
+            .x img{
+                padding: 2px;
+                margin-top: 5px;
+            }
+
+            .purpose {
+                display: flex;
+                justify-content: space-evenly;
+                flex-wrap: wrap;
+                align-items: center;
+        
+            }
+
+            .task{
+                width: 500px;
+                height: 450px;
+                text-align: center;
+                font-size: 20px;
+                border: 1px solid black;
+                margin-bottom:50px; 
+            }
+        </style>
+	</head>
+	<body>
+        <header>
+            <h3>Clean water for EVERYONE</h3>
+        </header>
+
+        <nav>
+            <div class="logo">
+                <a href="home.html"><img src="images/Logo.png" alt="Website Logo"></a>
+            </div>
+            <div class="toggle" onclick="toggleMenu()">
+                <a href="#"><img src="images/menue.png" alt="Menue"  width="40px"></a>
+            </div>
+            <ul class="menue">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="info.html">Info</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+        <script>
+            function toggleMenu(){
+                const menu=document.querySelector('.menue');
+                menu.classList.toggle('active');
+            }
+        </script>
+
+        <main>
+        <div class="background">
+            <img src="images/background_home.jpg" alt="Background" width="100%" height="700px">
+            <div class="text">
+                <h1>Clean Water and Sanitation for Everyone, Everywhere.</h1>  
+            </div>
+        </div>
+
+        <div class="about">
+            <div class="x">
+                <img src="images/Logo.png" alt="websitelogo">
+                <h1>Who We Are?</h1> 
+                <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                Phasellus imperdiet, nulla et dictum interdum, nisi lorem egestas 
+                odio, vitae scelerisque enim ligula venenatis dolor. Maecenas nisl est, 
+                ultrices nec congue eget, auctor vitae massa.
+                </p>
+            </div>
+        </div>
+
+        <div class="purpose">
+            <div class="task">
+                <img src="images/mission.png">
+                <h1>Our Mission</h1>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                    Phasellus imperdiet, nulla et dictum interdum, nisi lorem egestas 
+                    odio, vitae scelerisque enim ligula venenatis dolor. Maecenas nisl est, 
+                    ultrices nec congue eget, auctor vitae massa.
+                </p>
+            </div>
+
+            <div class="task">
+                <img src="images/vision.png">
+                <h1>Our Vision</h1>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                    Phasellus imperdiet, nulla et dictum interdum, nisi lorem egestas 
+                    odio, vitae scelerisque enim ligula venenatis dolor. Maecenas nisl est, 
+                    ultrices nec congue eget, auctor vitae massa.
+                </p>
+            </div>
+        </div>
+        </br>
+        <div class="container">
+            <div class="card">
+                <img src="images/card1.jpg" alt="Safe Drinking Water"  width="300px" height="450px">
+                <div class="article">
+                    <h1>Safe Drinking Water</h1>
+                    <p>Access to safe, affordable drinking water is still a challenge for billions. Reliable sources prevent disease and improve community health.</p>
+                </div>    
+            </div>
+
+            <div class="card">
+                <img src="images/card2.jpg" alt="Improved Sanitation"  width="300px" height="450px" >
+                <div class="article">
+                    <h1>Improved Sanitation</h1>
+                    <p>Sanitation and hygiene protect dignity, reduce health risks, and prevent the spread of deadly diseases. Toilets and waste management save lives.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/card3.jpg" alt="Sustainable Water Use"  width="300px" height="450px">
+                <div class="article">
+                    <h1>Sustainable Water Use</h1>
+                    <p>Rivers, lakes, and groundwater need protection. Sustainable water management ensures people, agriculture, and ecosystems thrive together.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/card4.jpg" alt="Healthy Communities" width="300px" height="450px" >
+                <div class="article">
+                    <h1>Healthy Communities</h1>
+                    <p>Clean water and sanitation reduce child mortality, boost education (especially for girls), and create stronger, more resilient communities.</p>
+                </div>
+            </div>
+        </div>
+        </main>
+        
+        <footer class="footer">
+            <div class="contact">
+                <h2>Get in Touch</h2>
+                <span class="topics">Find Us</span>
+                <p>Galle Road, Colombo, Sri Lanka</p>
+
+                <span class="topics">Call Us</span>
+                <p>+94 865 741 963</p>
+
+                <span class="topics">Write Us</span>
+                <p><a href="#">waterforall@gmail.com</a></p>
+            </div>
+
+            <div class="links">
+                <h2>Quick Links</h2>
+                <p><a href="home.html">Home</a></p>
+                <p><a href="info.html">Info</a></p>
+                <p><a href="table.html">Table</a></p>
+                <p><a href="contact.html">Contact</a></p>
+                <p><a href="about.html">About</a></p>
+            </div>
+
+            <div class="social">
+                <h2>Follow Us</h2>
+                <a href="#"><img src="images/whatsapp.png"></a>
+                <a href="#"><img src="images/youtube.png"></a>
+                <a href="#"><img src="images/linkedin.png"></a>
+                <a href="#"><img src="images/facebook.png"></a>
+            </div>
+            
+            
+        </footer>
+        <div class="copyright">
+            <p>&copy; copyright 2025. All rights reserved</p>
+        </div>
+	</body>
+</html>
